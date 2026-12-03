@@ -51,7 +51,7 @@ Evidence is stored under `/Assignment 4 - DVWA/04-Reflected-XSS/`.
 
 ### High
 - [01-high-security-level-confirmed.png](../evidence/04-Reflected-XSS/01-high-security-level-confirmed.png) — security-level confirmation.
-- [01-high-security-level-confirmed(1).png](../evidence/04-Reflected-XSS/01-high-security-level-confirmed(1).png) — second security-level capture; retained. The canonical Chapter 4 reference is [[01-high-security-level-confirmed.png](../evidence/04-Reflected-XSS/01-high-security-level-confirmed.png)](../evidence/04-Reflected-XSS/01-high-security-level-confirmed.png); a duplicate-source copy is retained under `duplicate-source-copies/High/`.
+- [01-high-security-level-confirmed(1).png](../evidence/04-Reflected-XSS/01-high-security-level-confirmed%281%29.png) — second security-level capture; retained. The canonical Chapter 4 reference is [[01-high-security-level-confirmed.png](../evidence/04-Reflected-XSS/01-high-security-level-confirmed.png)](../evidence/04-Reflected-XSS/01-high-security-level-confirmed.png); a duplicate-source copy is retained under `duplicate-source-copies/High/`.
 - [02-high-reflected-xss-source.png](../evidence/04-Reflected-XSS/02-high-reflected-xss-source.png) — High source-code capture.
 - [02-high-mixed-case-test-no-execution.png](../evidence/04-Reflected-XSS/02-high-mixed-case-test-no-execution.png) — mixed-case test result with no alert.
 - [03-high-html-rendering.png](../evidence/04-Reflected-XSS/03-high-html-rendering.png) — HTML-rendering test result.

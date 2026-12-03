@@ -4,9 +4,9 @@ This directory contains cross-chapter material, shared captures, historical work
 
 ## Navigation
 
-- [Submission index](../../docs/00-submission-index.md) — authoritative chapter order and submission status.
-- [Evidence register](../../docs/08-evidence-register.md) — live inventory, report-reference checks and qualifications.
-- [Final reconciliation note](10-final-reconciliation-note.md) — supersedes older progress trackers.
-- [Chapter reports](../../docs/) — authoritative final reports for Chapters 1–7.
+- [Project status and next steps](../../docs/00-submission-index.md) — current assessment position and recommended continuation.
+- [Chapter reports](../../docs/) — technical reports for Chapters 1–7.
+- [Evidence guide](../README.md) — how to navigate and interpret supporting material.
+- [Final reconciliation note](10-final-reconciliation-note.md) — context for the consolidated assessment record.
 
-Chapter-specific screenshots belong in their numbered folders. Historical and cross-chapter material remains here where moving it could obscure provenance. The presence of a file here does not mean it is primary evidence cited by a final report.
+Chapter-specific screenshots belong in their numbered folders. Historical and cross-chapter material remains here where moving it could obscure provenance. A file's presence here does not, by itself, mean it is primary evidence cited by a final report.

@@ -24,7 +24,7 @@ The captured `low.php` source reads the supplied value from `$_REQUEST['ip']` an
 
 **Finding:** command execution was demonstrated. The commands ran with the DVWA service account's privileges (`_dvwa`); the evidence does not show root access.
 
-Evidence: `01-low-command-injection-initial-form.png` through `05-low-command-injection-pwd-working-directory.png`, plus `12-low-command-injection-source-code.png`.
+Evidence: `01-low-command-injection-initial-form.png` through `05-low-command-injection-pwd-working-directory.png`, plus the canonical capture [`12-low-command-injection-source-code.png`](../evidence/02-Command-Injection/12-low-command-injection-source-code.png). The duplicate-source copy is retained separately under `evidence/02-Command-Injection/duplicate-source-copies/` and is not a second test.
 
 ### 3.2 Medium
 

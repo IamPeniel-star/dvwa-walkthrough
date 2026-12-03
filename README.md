@@ -28,9 +28,9 @@ Each chapter distinguishes:
 
 A blank response, HTTP status code, or source-code weakness is not automatically treated as proof of successful exploitation. Findings are limited to the inputs and screenshots recorded in the reports.
 
-## Evidence
+## Evidence status
 
-Screenshots and supporting artifacts are organized under `evidence/` by chapter and security level. Filenames cited in the reports should be used to locate the corresponding captures. Duplicate and historical captures are retained where they provide context; they are not silently treated as independent proof.
+The chapter reports identify the original screenshot filenames and distinguish primary proof from contextual or inconclusive captures. The source screenshots are preserved in the working Library package but are **not included in this initial GitHub publication**. The repository currently contains the reports and submission index only; do not interpret a filename reference as an uploaded image. Evidence files should be added under `evidence/` in chapter/security-level folders before treating this repository as a complete evidence archive.
 
 ## Responsible use
 

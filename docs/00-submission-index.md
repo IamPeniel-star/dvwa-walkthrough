@@ -6,7 +6,7 @@
 
 ## Executive status
 
-The seven chapter workstreams are documented in the Library and published in this repository. The full retained evidence collection has also been uploaded as a ZIP archive under evidence/. The archive upload is verified, but screenshots are not yet expanded into individually browsable chapter folders. Instructor-specific export requirements, final destination, and acceptance/grade remain unverified.
+The seven chapter workstreams are documented in the Library and published in this repository. The full retained evidence collection has also been uploaded as a ZIP archive under evidence/. The archive upload is verified. A chapter-by-chapter filename cross-check is now published in [the evidence register](08-evidence-register.md). Screenshots remain bundled in the ZIP rather than individually browsable chapter folders. Instructor-specific export requirements, final destination, and acceptance/grade remain unverified.
 
 ## Authoritative chapter documents
 
@@ -19,6 +19,10 @@ The seven chapter workstreams are documented in the Library and published in thi
 | 5 | File Inclusion | [File Inclusion report](05-file-inclusion.md) | Low and tested Medium LFI demonstrated; tested High traversal request rejected; Impossible allowlist accepted permitted pages and rejected tested unlisted/traversal values. No successful High bypass is claimed. |
 | 6 | SQL Injection | [SQL Injection report](06-sql-injection-report.md) | Markdown report is published here; the original DOCX is retained in the evidence archive. Low/Medium tautology results demonstrated; High output does not prove multi-row extraction. |
 | 7 | Blind SQL Injection | [Blind SQL Injection report](07-blind-sql-injection.md) | Low, Medium and High Boolean true/false behaviour demonstrated; Impossible numeric validation and defensive source controls documented. No automated password-hash extraction is claimed. |
+
+## Evidence cross-check
+
+A filename-level chapter cross-check and archive-layout clarification are available in [08-evidence-register.md](08-evidence-register.md). The register records exact-filename exceptions and the limits of the automated check; it is a navigation aid, not a visual re-review of every screenshot.
 
 ## Required reading order for the reviewer
 
@@ -58,8 +62,10 @@ The public repository Akinloye3264/dvwa_walkthrough was linked in Slack on 11 Se
 - [x] Complete 252-file evidence archive uploaded to evidence/dvwa-assignment-4-full-evidence.zip.
 - [x] Archive manifest included with file sizes and SHA-256 hashes.
 - [ ] Expand evidence into individually browsable chapter folders, if useful or required by the instructor; preserve the ZIP as the complete archive.
-- [ ] Assemble a clean seven-chapter submission bundle in the instructor-required format.
-- [ ] Verify every screenshot referenced by each report is present and readable in the final exported bundle.
+- [x] Create a supplementary submission cover and evidence-register PDF locally; it does not replace the seven chapter reports.
+- [ ] Assemble a complete seven-chapter export in the instructor-required format.
+- [x] Cross-check chapter report screenshot/evidence filenames against the retained ZIP; one Command Injection filename reference remains unmatched and is flagged in the evidence register.
+- [ ] Visually inspect every cited screenshot in the final instructor-format export.
 - [ ] Confirm the instructor's required naming convention and final submission destination.
 - [x] Updated repository link posted in the assignment Slack channel: [Slack update](https://mensecconsulting.slack.com/archives/C0BM1E2MGJ1/p1796294699115429).
 - [ ] Confirm instructor receipt/acceptance or grade; no acceptance is evidenced here.

@@ -49,6 +49,58 @@ The reviewed evidence demonstrates Boolean-based Blind SQL Injection at Low, Med
 - High: `H01`–`H09`.
 - Impossible: `I01`–`I09` (I06/I07 are explicitly inconclusive CSRF-failure evidence).
 
+
+## Direct evidence links (ID-to-file map)
+
+The short evidence IDs used in the analysis above map to these exact files in the live GitHub repository. Open each linked file to inspect the original capture.
+
+### Low
+- L01 — [Low security confirmed](../evidence/07-Blind-SQL-Injection/L01-low-security-confirmed.png)
+- L02 — [Baseline ID 1 exists](../evidence/07-Blind-SQL-Injection/L02-low-baseline-id-1-exists.png)
+- L03 — [True Boolean condition](../evidence/07-Blind-SQL-Injection/L03-low-true-boolean-condition.png)
+- L04 — [False Boolean condition](../evidence/07-Blind-SQL-Injection/L04-low-false-boolean-condition.png)
+- L05 — [Low source code, top](../evidence/07-Blind-SQL-Injection/L05-low-source-code-top.png)
+- L06 — [Low source code, bottom](../evidence/07-Blind-SQL-Injection/L06-low-source-code-bottom.png)
+- Supporting source analysis — [Low Blind SQLi source analysis](../evidence/07-Blind-SQL-Injection/low-blind-sqli-source-analysis.md)
+
+### Medium
+- M01 — [Medium security confirmed](../evidence/07-Blind-SQL-Injection/M01-medium-security-confirmed.png)
+- M02 — [Medium user-ID dropdown](../evidence/07-Blind-SQL-Injection/M02-medium-user-id-dropdown.png)
+- M03 — [Additional Medium security confirmation](../evidence/07-Blind-SQL-Injection/M03-medium-security-confirmed.png)
+- M04 — [Baseline ID 4 exists](../evidence/07-Blind-SQL-Injection/M04-medium-baseline-user-id-4-exists.png)
+- M05 — [Baseline Burp request](../evidence/07-Blind-SQL-Injection/M05-medium-burp-request.png)
+- M06 — [Baseline Burp response](../evidence/07-Blind-SQL-Injection/M06-medium-burp-response.png)
+- M07 — [False condition, ID 10 missing](../evidence/07-Blind-SQL-Injection/M07-medium-false-condition-user-id-10-missing.png)
+- M08 — [Medium source code, top](../evidence/07-Blind-SQL-Injection/M08-medium-source-code-top.png)
+- M09 — [Medium source code, bottom](../evidence/07-Blind-SQL-Injection/M09-medium-source-code-bottom.png)
+- M10 — [True condition exists](../evidence/07-Blind-SQL-Injection/M10-medium-true-condition-exists.png)
+- M11 — [False condition missing](../evidence/07-Blind-SQL-Injection/M11-medium-false-condition-missing.png)
+- Historical working notes — [Low review](../evidence/07-Blind-SQL-Injection/07-blind-sqli-low-review.md), [Medium progress](../evidence/07-Blind-SQL-Injection/07-blind-sqli-medium-progress.md), [Low completion review](../evidence/07-Blind-SQL-Injection/08-blind-sqli-low-completion-review.md), [Medium completion review](../evidence/07-Blind-SQL-Injection/09-blind-sqli-medium-completion-review.md)
+
+### High
+- H01 — [High security confirmed](../evidence/07-Blind-SQL-Injection/H01-high-security-confirmed.png)
+- H02 — [Cookie input and baseline](../evidence/07-Blind-SQL-Injection/H02-high-cookie-input-and-baseline.png)
+- H03 — [Baseline ID exists](../evidence/07-Blind-SQL-Injection/H03-high-baseline-user-id-exists.png)
+- H04 — [High source code, part 1](../evidence/07-Blind-SQL-Injection/H04-high-source-code-part1.png)
+- H05 — [High source code, part 2](../evidence/07-Blind-SQL-Injection/H05-high-source-code-part2.png)
+- H06 — [True Boolean condition](../evidence/07-Blind-SQL-Injection/H06-high-boolean-true-burp.png)
+- H07 — [False Boolean condition](../evidence/07-Blind-SQL-Injection/H07-high-boolean-false-burp.png)
+- H08 — [False condition HTTP 404](../evidence/07-Blind-SQL-Injection/H08-high-false-condition-http-404.png)
+- H09 — [True condition HTTP 200](../evidence/07-Blind-SQL-Injection/H09-high-true-condition-http-200.png)
+
+### Impossible
+- I01 — [Impossible security confirmed](../evidence/07-Blind-SQL-Injection/I01-impossible-security-confirmed.png)
+- I02 — [Baseline numeric ID 1](../evidence/07-Blind-SQL-Injection/I02-impossible-baseline-user-id-1.png)
+- I03 — [Impossible source code, part 1](../evidence/07-Blind-SQL-Injection/I03-impossible-source-code-part1.png)
+- I04 — [Impossible source code, part 2](../evidence/07-Blind-SQL-Injection/I04-impossible-source-code-part2.png)
+- I05 — [Non-numeric input rejected](../evidence/07-Blind-SQL-Injection/I05-impossible-nonnumeric-input-abc.png)
+- I06 — [Earlier injection attempt blocked by CSRF error](../evidence/03-CSRF/I06-injection-attempt-csrf-error-response.png) — inconclusive for SQL Injection
+- I07 — [Earlier tokenless attempt redirected](../evidence/07-Blind-SQL-Injection/I07-injection-attempt-302-redirect.png) — inconclusive for SQL Injection
+- I08 — [Injection-style input rejected](../evidence/07-Blind-SQL-Injection/I08-impossible-injection-style-input-rejected.png)
+- I09 — [Valid numeric ID 1 works](../evidence/07-Blind-SQL-Injection/I09-impossible-valid-numeric-id-1.png)
+
+Duplicate M01/M02 captures are retained with alternate filenames. The links above select one canonical capture per ID. I06 belongs to the CSRF evidence folder, not the Blind SQL Injection folder; the cross-folder link is intentional because that attempt failed CSRF validation before it could test SQL Injection.
+
 ## Overall conclusion
 
 The local DVWA lab demonstrates Boolean-based Blind SQL Injection at Low, Medium, and High. The High implementation changes the input channel to a cookie and changes response behaviour, but the tested MySQL query remains injectable. Impossible adds layered controls that prevent the tested injection-style string from reaching SQL execution and uses prepared statements with integer binding.

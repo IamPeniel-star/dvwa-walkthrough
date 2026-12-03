@@ -40,6 +40,7 @@ Claims remain deliberately narrow: no root access; CSRF High anomaly unverified;
 - [x] Chapter 5–7 findings retain evidence qualifications.
 - [x] Historical repository claims kept separate.
 - [x] Evidence manifest retained.
+- [x] Screenshot references in all seven reports converted to direct repository links and checked against the live GitHub tree; no broken local evidence links remain.
 - [ ] Complete seven-chapter export in instructor-required format.
 - [ ] Complete a final visual readability pass on every cited screenshot in the instructor-ready export.
 - [ ] Confirm instructor naming convention and submission destination.

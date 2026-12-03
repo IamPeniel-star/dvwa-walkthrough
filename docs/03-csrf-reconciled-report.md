@@ -49,13 +49,13 @@ The source contains a Referer-based check, but the controlled runtime request wi
 **Evidence location:** `/Assignment 4 - DVWA/02-CSRF/`
 
 Relevant evidence:
-- `08-csrf-medium-source-code.png`
-- `21-medium-csrf-legitimate-password-change-network-capture.png`
-- `22-medium-csrf-request-referer-header.png`
-- `24-medium-csrf-request-without-referer-header.png`
-- `25-medium-csrf-original-password-restoration-verified.png`
+- [08-csrf-medium-source-code.png](../evidence/03-CSRF/08-csrf-medium-source-code.png)
+- [21-medium-csrf-legitimate-password-change-network-capture.png](../evidence/03-CSRF/21-medium-csrf-legitimate-password-change-network-capture.png)
+- [22-medium-csrf-request-referer-header.png](../evidence/03-CSRF/22-medium-csrf-request-referer-header.png)
+- [24-medium-csrf-request-without-referer-header.png](../evidence/03-CSRF/24-medium-csrf-request-without-referer-header.png)
+- [25-medium-csrf-original-password-restoration-verified.png](../evidence/03-CSRF/25-medium-csrf-original-password-restoration-verified.png)
 
-`23-medium-csrf-edit-resend-referer-header-control.png` records the unsuccessful attempt to alter the Referer header through Firefox's Edit and Resend interface; it is contextual evidence, not proof of the bypass.
+[23-medium-csrf-edit-resend-referer-header-control.png](../evidence/03-CSRF/23-medium-csrf-edit-resend-referer-header-control.png) records the unsuccessful attempt to alter the Referer header through Firefox's Edit and Resend interface; it is contextual evidence, not proof of the bypass.
 
 ### 3.3 High
 
@@ -107,13 +107,13 @@ The source code implements multiple protections. The final controlled tokenless 
 **Evidence location:** `/Assignment 4 - DVWA/03-CSRF/Impossible/`
 
 Relevant evidence:
-- `07-impossible-csrf-form-network-ready.png`
-- `08-impossible-csrf-valid-password-change-network-result.png`
-- `09-impossible-csrf-test-credentials-popup.png`
-- `10-impossible-csrf-tokenless-replay-network-redirect.png`
-- `11-impossible-csrf-tokenless-302-location-header.png`
-- `01-csrf-impossible-source-validation.png`
-- `02-csrf-impossible-source-update-and-token-rotation.png`
+- [07-impossible-csrf-form-network-ready.png](../evidence/03-CSRF/07-impossible-csrf-form-network-ready.png)
+- [08-impossible-csrf-valid-password-change-network-result.png](../evidence/03-CSRF/08-impossible-csrf-valid-password-change-network-result.png)
+- [09-impossible-csrf-test-credentials-popup.png](../evidence/03-CSRF/09-impossible-csrf-test-credentials-popup.png)
+- [10-impossible-csrf-tokenless-replay-network-redirect.png](../evidence/03-CSRF/10-impossible-csrf-tokenless-replay-network-redirect.png)
+- [11-impossible-csrf-tokenless-302-location-header.png](../evidence/03-CSRF/11-impossible-csrf-tokenless-302-location-header.png)
+- [01-csrf-impossible-source-validation.png](../evidence/03-CSRF/01-csrf-impossible-source-validation.png)
+- [02-csrf-impossible-source-update-and-token-rotation.png](../evidence/03-CSRF/02-csrf-impossible-source-update-and-token-rotation.png)
 
 ## 4. Overall comparison
 

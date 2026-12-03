@@ -11,16 +11,20 @@ Evidence is committed as browsable chapter folders:
 - [07 — Blind SQL Injection](07-Blind-SQL-Injection/)
 - [00 — General and Shared](00-General-and-Shared/)
 
-The [manifest](MANIFEST.md) maps organized files to original archive paths and records byte sizes and SHA-256 hashes.
+The [manifest](MANIFEST.md) records the provenance of the separately prepared chapter-organized archive. It is an archive manifest, not a guarantee that every historical archive path remains a live path in the current GitHub tree.
 
-## Inventory
+## Live repository inventory
 
-The 3 December 2026 recursive GitHub tree inspection found 251 files in the eight chapter/shared folders, plus this README and the manifest at the evidence root. Seven final reports are under `../docs/`.
+The audited live GitHub tree contains 255 files in the eight chapter/shared folders: 228 images and 27 supporting documents. The evidence root also contains this README and `MANIFEST.md`. The seven final chapter reports and the current inventory/link audit are under `../docs/`.
+
+See the [submission index](../docs/00-submission-index.md) and [evidence register](../docs/08-evidence-register.md) for the authoritative chapter order, current inventory, report-link audit and evidence qualifications.
 
 ## Downloadable archives
 
-The original flat ZIP and a chapter-organized ZIP were prepared separately. The organized ZIP contains the same 252 original files plus README and MANIFEST; it passed a local ZIP integrity test, and source files were hash-compared against the original archive. Neither ZIP is committed to this repository. The chapter folders here are the live GitHub evidence structure.
+The original flat ZIP and a chapter-organized ZIP were prepared separately. The organized ZIP contains the same 252 original materialized files plus README and MANIFEST; it passed a local ZIP integrity test, and all 252 source files were hash-compared against the original archive. Neither ZIP is committed to this repository.
+
+The organized ZIP predates the latest small GitHub documentation changes. The current GitHub chapter folders are the authoritative browsable repository copy; the ZIP is a preserved evidence handoff/archive copy. Do not treat the ZIP and the live GitHub tree as identical snapshots.
 
 ## Handling
 
-Preserve original screenshots, duplicate-source files and historical working notes. The manifest is a provenance aid; it does not mean every file is primary evidence cited by a final report. See [the evidence register](../docs/08-evidence-register.md).
+Preserve original screenshots, duplicate-source files and historical working notes. The manifest is a provenance aid; it does not mean every file is primary evidence cited by a final report. The presence of a file in a chapter folder does not make it proof of a successful exploit. Use the final chapter reports for interpretation and the [evidence register](../docs/08-evidence-register.md) for review limitations.

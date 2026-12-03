@@ -9,9 +9,9 @@ This register describes the live GitHub evidence folders. It is a navigation and
 
 | Folder | Files | Images | Supporting docs |
 |---|---:|---:|---:|
-| 00-General-and-Shared | 49 | 36 | 13 |
+| 00-General-and-Shared | 48 | 36 | 12 |
 | 01-Setup | 5 | 5 | 0 |
-| 02-Command-Injection | 34 | 32 | 2 |
+| 02-Command-Injection | 35 | 32 | 3 |
 | 03-CSRF | 54 | 51 | 3 |
 | 04-Reflected-XSS | 26 | 26 | 0 |
 | 05-File-Inclusion | 27 | 27 | 0 |

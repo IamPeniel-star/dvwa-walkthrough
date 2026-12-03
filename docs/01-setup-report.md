@@ -13,11 +13,11 @@ Record the local Damn Vulnerable Web Application (DVWA) environment used for Ass
 ## Evidence inventory
 The dedicated GitHub Setup folder contains five screenshots:
 
-1. `01-security-level-low.png` — DVWA security page showing Low.
-2. `02-dvwa-dashboard-admin-login-impossible.png` — authenticated DVWA dashboard/admin session with the Impossible security setting visible in the capture.
-3. `03-dvwa-security-level-low-confirmed.png` — security page confirming Low.
-4. `10-nginx-vhost-directory-listing.png` — supporting Nginx virtual-host configuration evidence.
-5. `11-dvwa-nginx-vhost-configuration.png` — supporting Nginx virtual-host configuration evidence.
+1. [01-security-level-low.png](../evidence/01-Setup/01-security-level-low.png) — DVWA security page showing Low.
+2. [02-dvwa-dashboard-admin-login-impossible.png](../evidence/01-Setup/02-dvwa-dashboard-admin-login-impossible.png) — authenticated DVWA dashboard/admin session with the Impossible security setting visible in the capture.
+3. [03-dvwa-security-level-low-confirmed.png](../evidence/01-Setup/03-dvwa-security-level-low-confirmed.png) — security page confirming Low.
+4. [10-nginx-vhost-directory-listing.png](../evidence/01-Setup/10-nginx-vhost-directory-listing.png) — supporting Nginx virtual-host configuration evidence.
+5. [11-dvwa-nginx-vhost-configuration.png](../evidence/01-Setup/11-dvwa-nginx-vhost-configuration.png) — supporting Nginx virtual-host configuration evidence.
 
 The first three are the primary dashboard/security-state captures. The two Nginx screenshots are retained as supporting environment evidence; they are not proof of a complete installation process.
 

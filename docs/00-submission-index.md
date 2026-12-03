@@ -1,22 +1,25 @@
 # Assignment 4 — DVWA Submission Index and Final Readiness Review
 
 **Review date:** 3 December 2026  
-**Lab target:** http://127.0.0.1:42001 (local Kali Linux VM)
+**Lab target:** `http://127.0.0.1:42001` (local Kali Linux VM)  
+**Repository:** https://github.com/IamPeniel-star/dvwa-walkthrough
 
 ## Executive status
 
-Seven chapter reports and chapter evidence folders are published. Evidence is browsable under `evidence/01-Setup/` through `evidence/07-Blind-SQL-Injection/`; cross-chapter and historical working material is retained under `evidence/00-General-and-Shared/`. The organized ZIP prepared for handoff is **not committed** to this repository. See the [evidence register](08-evidence-register.md). Instructor-specific export requirements, destination and acceptance/grade remain unverified.
+Seven chapter reports and chapter evidence folders are published. The live evidence tree contains 255 chapter/shared files: 228 images and 27 supporting documents. All 163 local evidence/document links in the seven reports resolve against the complete GitHub tree at the audited commit. The visual triage and technical qualifications are documented in the [evidence register](08-evidence-register.md).
+
+The chapter-organized ZIP is a separate handoff artifact and is **not** committed to this repository. Instructor-specific export requirements, destination, receipt, acceptance and grade remain unverified.
 
 ## Authoritative chapter documents
 
 | Chapter | Topic | Report | Status / qualification |
 |---|---|---|---|
-| 1 | Setup | [Setup](01-setup-report.md) | Three dashboard/security screenshots; two additional Nginx configuration captures retained as supporting environment evidence. No installation log or full environment manifest. |
-| 2 | Command Injection | [Command Injection](02-command-injection.md) | Execution documented at all four levels. High output screenshot does not show the input; payload is based on user's confirmation. No root access claim. |
+| 1 | Setup | [Setup](01-setup-report.md) | Three primary dashboard/security screenshots and two supporting Nginx configuration captures. No installation log or full environment manifest. |
+| 2 | Command Injection | [Command Injection](02-command-injection.md) | Execution documented at Low, Medium and High; tested injection rejected at Impossible. High output screenshot does not show the input; payload is based on user's confirmation. No root access claim. |
 | 3 | CSRF | [Reconciled CSRF](03-csrf-reconciled-report.md) | Medium no-Referer request changed password; High anomaly unverified; Impossible tokenless replay captured a 302 redirect. |
 | 4 | Reflected XSS | [Reflected XSS](04-reflected-xss.md) | Low execution and Medium mixed-case bypass demonstrated; tested High inputs did not execute; Impossible output encoding observed. |
 | 5 | File Inclusion | [File Inclusion](05-file-inclusion.md) | Low and tested Medium LFI demonstrated; tested High traversal rejected; no successful High bypass claim. |
-| 6 | SQL Injection | [SQL Injection](06-sql-injection-report.md) | Low/Medium tautology demonstrated; High output does not prove multi-row extraction. Original DOCX retained in evidence collection. |
+| 6 | SQL Injection | [SQL Injection](06-sql-injection-report.md) | Low quoted tautology and Medium unquoted numeric tautology returned multiple records; High output does not prove multi-row extraction. |
 | 7 | Blind SQL Injection | [Blind SQL Injection](07-blind-sql-injection.md) | Boolean true/false behaviour demonstrated at Low/Medium/High; Impossible controls documented. No automated hash extraction claim. |
 
 ## Reviewer sequence
@@ -24,7 +27,8 @@ Seven chapter reports and chapter evidence folders are published. Evidence is br
 1. Read this index.
 2. Read the Setup report.
 3. Read Chapters 2–7.
-4. Open the corresponding numbered evidence folder and use the [manifest](../evidence/MANIFEST.md) for provenance.
+4. Open the corresponding evidence folder and use the [manifest](../evidence/MANIFEST.md) for provenance.
+5. Consult the [evidence register](08-evidence-register.md) for the current file inventory, link audit, visual review notes and interpretation safeguards.
 
 ## Reconciliation decisions
 
@@ -36,16 +40,16 @@ Claims remain deliberately narrow: no root access; CSRF High anomaly unverified;
 
 - [x] Seven chapter reports identified and published.
 - [x] Chapter evidence folders individually browsable.
-- [x] Setup evidence inventory reconciled: three primary screenshots and two supporting Nginx captures.
-- [x] Chapter 5–7 findings retain evidence qualifications.
-- [x] Historical repository claims kept separate.
-- [x] Evidence manifest retained.
-- [x] Screenshot references in all seven reports converted to direct repository links and checked against the live GitHub tree; no broken local evidence links remain.
-- [ ] Complete seven-chapter export in instructor-required format.
-- [ ] Complete a final visual readability pass on every cited screenshot in the instructor-ready export.
-- [ ] Confirm instructor naming convention and submission destination.
+- [x] Live inventory recounted from the complete GitHub tree: 255 chapter/shared files, comprising 228 images and 27 supporting documents.
+- [x] All 163 local Markdown links in the seven reports resolved against the live repository tree; zero broken local links.
+- [x] Visual triage performed across all 228 archived image files; decisive evidence spot-checked at full resolution. Limitations are documented in the evidence register.
+- [x] Chapter 6 report formatting cleaned and Low/Medium payload descriptions aligned to what the screenshots actually show.
+- [x] Technical qualifications and inconclusive tests preserved.
+- [x] Historical repository claims kept separate; original evidence archive preserved.
+- [ ] Produce/confirm the exact instructor-required final export format and naming convention.
+- [ ] Confirm submission destination and upload the final package.
 - [ ] Confirm instructor receipt/acceptance or grade.
 
-**Readiness:** Practical chapter work is documented for the reviewed test sets. GitHub reports and evidence folders are published. The organized ZIP is a separate handoff artifact, not a repository file. Instructor submission and acceptance remain unverified.
+**Readiness:** The practical chapter work is documented for the reviewed test sets. Repository structure, evidence inventory, report links and visual triage have been checked. The remaining external dependency is the instructor's exact submission format/destination and confirmation of receipt. The organized ZIP remains a separate handoff artifact; it is not represented as an instructor submission.
 
 Repository publication is not the same as instructor submission or acceptance. Preserve original screenshots, duplicate-source files and historical notes.

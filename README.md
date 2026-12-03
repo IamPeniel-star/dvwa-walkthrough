@@ -1,8 +1,8 @@
 # DVWA Security Assessment & Walkthrough
 
-A structured, evidence-led walkthrough of the Damn Vulnerable Web Application (DVWA), covering setup and six vulnerability classes across the application's Low, Medium, High, and Impossible security levels.
+A structured, evidence-led walkthrough of the Damn Vulnerable Web Application (DVWA), covering setup and six vulnerability classes across Low, Medium, High, and Impossible security levels.
 
-> **Scope and authorization:** All practical testing documented here was performed against a local DVWA instance at `http://127.0.0.1:42001` in a Kali Linux virtual machine. This repository is an educational lab report, not guidance to test systems without explicit authorization.
+> **Scope and authorization:** All practical testing documented here was performed against a local DVWA instance at http://127.0.0.1:42001 in a Kali Linux virtual machine. This repository is an educational lab report, not guidance to test systems without explicit authorization.
 
 ## Contents
 
@@ -20,17 +20,15 @@ The [submission index](docs/00-submission-index.md) identifies the authoritative
 
 ## Assessment approach
 
-Each chapter distinguishes:
-- **Observed behaviour** from source-code interpretation.
-- Results at each security level.
-- Evidence limitations and unverified observations.
-- Defensive recommendations and security lessons.
+Each chapter distinguishes observed behaviour from source-code interpretation, records results by security level, discloses evidence limitations and unverified observations, and provides defensive recommendations. A blank response, HTTP status code, or source-code weakness is not automatically treated as proof of successful exploitation.
 
-A blank response, HTTP status code, or source-code weakness is not automatically treated as proof of successful exploitation. Findings are limited to the inputs and screenshots recorded in the reports.
+## Evidence package
 
-## Evidence status
+The complete retained evidence collection is committed as [the full evidence ZIP](evidence/dvwa-assignment-4-full-evidence.zip). It contains 252 files materialized from the Assignment 4 Library package (228 images and 24 supporting documents), plus a root manifest with file sizes and SHA-256 hashes.
 
-The chapter reports identify the original screenshot filenames and distinguish primary proof from contextual or inconclusive captures. The source screenshots are preserved in the working Library package but are **not included in this initial GitHub publication**. The repository currently contains the reports and submission index only; do not interpret a filename reference as an uploaded image. Evidence files should be added under `evidence/` in chapter/security-level folders before treating this repository as a complete evidence archive.
+**Packaging detail:** the archive stores the materialized files together under its evidence directory rather than recreating the original chapter-folder hierarchy. Filenames are unique within the archive, and the manifest records every archive path, size, and hash. The ZIP is a complete downloadable evidence bundle, but screenshots are not yet individually browsable as chapter folders in GitHub. See [Evidence package notes](evidence/README.md).
+
+The ZIP's presence in GitHub has been verified. Its upload does not, by itself, verify that every screenshot cited by every report is readable in a final exported submission.
 
 ## Responsible use
 
@@ -38,4 +36,4 @@ Use DVWA only in an isolated lab or another environment for which you have expli
 
 ## Status
 
-The reports reflect the reviewed local test evidence as of **3 December 2026**. Repository publication does not imply instructor acceptance or grading.
+The reports reflect the reviewed local test evidence as of **3 December 2026**. Repository publication and evidence upload do not imply instructor acceptance or grading.

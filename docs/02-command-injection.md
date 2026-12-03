@@ -24,7 +24,7 @@ The captured `low.php` source reads the supplied value from `$_REQUEST['ip']` an
 
 **Finding:** command execution was demonstrated. The commands ran with the DVWA service account's privileges (`_dvwa`); the evidence does not show root access.
 
-Evidence: `01-low-command-injection-initial-form.png` through `05-low-command-injection-pwd-working-directory.png`, plus the canonical capture [`12-low-command-injection-source-code.png`](../evidence/02-Command-Injection/12-low-command-injection-source-code.png). The duplicate-source copy is retained separately under `evidence/02-Command-Injection/duplicate-source-copies/` and is not a second test.
+Evidence: [01-low-command-injection-initial-form.png](../evidence/02-Command-Injection/01-low-command-injection-initial-form.png) through [05-low-command-injection-pwd-working-directory.png](../evidence/02-Command-Injection/05-low-command-injection-pwd-working-directory.png), plus the canonical capture [[12-low-command-injection-source-code.png](../evidence/02-Command-Injection/12-low-command-injection-source-code.png)](../evidence/02-Command-Injection/12-low-command-injection-source-code.png). The duplicate-source copy is retained separately under `evidence/02-Command-Injection/duplicate-source-copies/` and is not a second test.
 
 ### 3.2 Medium
 
@@ -34,7 +34,7 @@ The inspected `medium.php` source shows a substitution/blacklist step that remov
 
 **Finding:** command execution remained possible with the tested pipe input. The semicolon test's lack of visible output is only an observation about that payload; it does not prove that all injection is blocked. The source's selective blacklist is incomplete.
 
-Evidence: `06-dvwa-security-level-medium-confirmed.png` through `11-medium-command-injection-id-user-and-group-context.png`.
+Evidence: [06-dvwa-security-level-medium-confirmed.png](../evidence/02-Command-Injection/06-dvwa-security-level-medium-confirmed.png) through [11-medium-command-injection-id-user-and-group-context.png](../evidence/02-Command-Injection/11-medium-command-injection-id-user-and-group-context.png).
 
 ### 3.3 High
 
@@ -44,7 +44,7 @@ The inspected `high.php` source trims the input and removes a broader list of sh
 
 **Finding:** command execution was still demonstrated at High by the no-space pipe variant. The spaced pipe and semicolon attempts did not show command output. These outcomes must be reported separately; the blank results do not establish that every injection form is blocked. The no-space result shows that the blacklist did not prevent the tested variant.
 
-**Evidence note:** `25-high-command-injection-whoami-output.png` visibly shows `_dvwa` beneath the Command Injection form. The input field is blank in this screenshot. The exact payload `127.0.0.1|whoami` is recorded from the user's confirmation that this was the input submitted for that result; the screenshot alone does not show the payload. Other supporting captures are `12-dvwa-security-level-high-confirmed.png`, `13-high-command-injection-source-code-analysis.png`, `14-high-command-injection-baseline-ping-localhost.png`, `15-high-command-injection-pipe-whoami-no-visible-output.png`, and `16-high-command-injection-semicolon-whoami-no-visible-output.png`. Older captures `21-high-no-space-pipe-whoami-confirmed-dvwa.png` and `23-high-command-injection-invalid-ip-response.png` were inspected and do not visibly support the claims implied by their filenames; they are not relied upon here.
+**Evidence note:** [25-high-command-injection-whoami-output.png](../evidence/02-Command-Injection/25-high-command-injection-whoami-output.png) visibly shows `_dvwa` beneath the Command Injection form. The input field is blank in this screenshot. The exact payload `127.0.0.1|whoami` is recorded from the user's confirmation that this was the input submitted for that result; the screenshot alone does not show the payload. Other supporting captures are [12-dvwa-security-level-high-confirmed.png](../evidence/02-Command-Injection/12-dvwa-security-level-high-confirmed.png), [13-high-command-injection-source-code-analysis.png](../evidence/02-Command-Injection/13-high-command-injection-source-code-analysis.png), [14-high-command-injection-baseline-ping-localhost.png](../evidence/02-Command-Injection/14-high-command-injection-baseline-ping-localhost.png), [15-high-command-injection-pipe-whoami-no-visible-output.png](../evidence/02-Command-Injection/15-high-command-injection-pipe-whoami-no-visible-output.png), and [16-high-command-injection-semicolon-whoami-no-visible-output.png](../evidence/02-Command-Injection/16-high-command-injection-semicolon-whoami-no-visible-output.png). Older captures [21-high-no-space-pipe-whoami-confirmed-dvwa.png](../evidence/02-Command-Injection/21-high-no-space-pipe-whoami-confirmed-dvwa.png) and [23-high-command-injection-invalid-ip-response.png](../evidence/02-Command-Injection/23-high-command-injection-invalid-ip-response.png) were inspected and do not visibly support the claims implied by their filenames; they are not relied upon here.
 
 ### 3.4 Impossible
 
@@ -61,7 +61,7 @@ The inspected `impossible.php` source shows:
 
 **Finding:** the valid localhost address was accepted, while the tested injection string was rejected by the input-validation branch. The screenshot does not show `whoami` output. The source still calls `shell_exec()` after validation; the security therefore depends on the validation and command construction being correct. The captured code checks four numeric components, but the evidence does not establish strict 0–255 range checks for every octet.
 
-Evidence: `17-dvwa-security-level-impossible-confirmed.png`, `18-impossible-command-injection-source-code-analysis.png`, `19-impossible-valid-ip-ping-baseline.png`, `20-impossible-invalid-ip-rejected.png`, `10-impossible-baseline-ping.png`, `11-impossible-pipe-injection-rejected.png`, `13-impossible-valid-ip-ping-success.png`, and `24-impossible-source-code-validation.png`.
+Evidence: [17-dvwa-security-level-impossible-confirmed.png](../evidence/02-Command-Injection/17-dvwa-security-level-impossible-confirmed.png), [18-impossible-command-injection-source-code-analysis.png](../evidence/02-Command-Injection/18-impossible-command-injection-source-code-analysis.png), [19-impossible-valid-ip-ping-baseline.png](../evidence/02-Command-Injection/19-impossible-valid-ip-ping-baseline.png), [20-impossible-invalid-ip-rejected.png](../evidence/02-Command-Injection/20-impossible-invalid-ip-rejected.png), [10-impossible-baseline-ping.png](../evidence/00-General-and-Shared/10-impossible-baseline-ping.png), [11-impossible-pipe-injection-rejected.png](../evidence/00-General-and-Shared/11-impossible-pipe-injection-rejected.png), [13-impossible-valid-ip-ping-success.png](../evidence/02-Command-Injection/13-impossible-valid-ip-ping-success.png), and [24-impossible-source-code-validation.png](../evidence/00-General-and-Shared/24-impossible-source-code-validation.png).
 
 ## 4. Comparison
 

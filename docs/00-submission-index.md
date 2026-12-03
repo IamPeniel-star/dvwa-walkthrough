@@ -6,9 +6,9 @@
 
 ## Executive status
 
-Seven chapter reports and chapter evidence folders are published. The live evidence tree contains 255 chapter/shared files: 228 images and 27 supporting documents. All 163 local evidence/document links in the seven reports resolve against the complete GitHub tree at the audited commit. The visual triage and technical qualifications are documented in the [evidence register](08-evidence-register.md).
+Seven chapter reports and chapter evidence folders are published. The live evidence tree contains 254 chapter/shared files: 227 images and 27 supporting documents. All 163 local evidence/document links in the seven reports resolve against the complete GitHub tree. Visual triage and technical qualifications are documented in the [evidence register](08-evidence-register.md).
 
-The chapter-organized ZIP is a separate handoff artifact and is **not** committed to this repository. Instructor-specific export requirements, destination, receipt, acceptance and grade remain unverified.
+The chapter-organized ZIP is a separate handoff/archive artifact and is **not** committed to this repository. It contains the preserved original image set, including one uncited legacy CSRF capture removed from the current branch for URL credential hygiene. Instructor-specific export requirements, destination, receipt, acceptance and grade remain unverified.
 
 ## Authoritative chapter documents
 
@@ -27,7 +27,7 @@ The chapter-organized ZIP is a separate handoff artifact and is **not** committe
 1. Read this index.
 2. Read the Setup report.
 3. Read Chapters 2–7.
-4. Open the corresponding evidence folder and use the [manifest](../evidence/MANIFEST.md) for provenance.
+4. Open the corresponding evidence folder and use the [manifest](../evidence/MANIFEST.md) for archive provenance.
 5. Consult the [evidence register](08-evidence-register.md) for the current file inventory, link audit, visual review notes and interpretation safeguards.
 
 ## Reconciliation decisions
@@ -40,16 +40,16 @@ Claims remain deliberately narrow: no root access; CSRF High anomaly unverified;
 
 - [x] Seven chapter reports identified and published.
 - [x] Chapter evidence folders individually browsable.
-- [x] Live inventory recounted from the complete GitHub tree: 255 chapter/shared files, comprising 228 images and 27 supporting documents.
+- [x] Live inventory recounted from the complete GitHub tree: 254 chapter/shared files, comprising 227 images and 27 supporting documents.
 - [x] All 163 local Markdown links in the seven reports resolved against the live repository tree; zero broken local links.
-- [x] Visual triage performed across all 228 archived image files; decisive evidence spot-checked at full resolution. Limitations are documented in the evidence register.
+- [x] Visual triage performed across all 228 images in the preserved archive; decisive evidence spot-checked at full resolution. Limitations are documented in the evidence register.
 - [x] Chapter 6 report formatting cleaned and Low/Medium payload descriptions aligned to what the screenshots actually show.
+- [x] Uncited legacy CSRF capture with a test-password-like URL value removed from the current branch; original retained in the local archive.
 - [x] Technical qualifications and inconclusive tests preserved.
 - [x] Historical repository claims kept separate; original evidence archive preserved.
-- [ ] Produce/confirm the exact instructor-required final export format and naming convention.
-- [ ] Confirm submission destination and upload the final package.
+- [ ] Confirm instructor naming convention and submission destination.
 - [ ] Confirm instructor receipt/acceptance or grade.
 
-**Readiness:** The practical chapter work is documented for the reviewed test sets. Repository structure, evidence inventory, report links and visual triage have been checked. The remaining external dependency is the instructor's exact submission format/destination and confirmation of receipt. The organized ZIP remains a separate handoff artifact; it is not represented as an instructor submission.
+**Readiness:** The practical chapter work is documented for the reviewed test sets. Repository structure, evidence inventory, report links and visual triage have been checked. The repository is the previously used submission format in the assignment workflow; the remaining external checks are confirmation that the posted repository link is the correct current one and that the instructor has received/accepted it. The organized ZIP remains a separate preserved archive, not a substitute for the current GitHub repository.
 
 Repository publication is not the same as instructor submission or acceptance. Preserve original screenshots, duplicate-source files and historical notes.

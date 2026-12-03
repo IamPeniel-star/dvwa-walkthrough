@@ -26,7 +26,7 @@ Each chapter distinguishes observed behaviour from source-code interpretation, r
 
 The complete retained evidence collection is committed as [the full evidence ZIP](evidence/dvwa-assignment-4-full-evidence.zip). It contains 252 files materialized from the Assignment 4 Library package (228 images and 24 supporting documents), plus a root manifest with file sizes and SHA-256 hashes.
 
-**Packaging detail:** the archive stores the materialized files together under its evidence directory rather than recreating the original chapter-folder hierarchy. Filenames are unique within the archive, and the manifest records every archive path, size, and hash. The ZIP is a complete downloadable evidence bundle, but screenshots are not yet individually browsable as chapter folders in GitHub. See [Evidence package notes](evidence/README.md).
+**Packaging detail:** the archive stores the materialized files together under its evidence directory rather than recreating the original chapter-folder hierarchy. Filenames are unique within the archive, and the manifest records every archive path, size, and hash. The ZIP is a complete downloadable evidence bundle, but screenshots are not yet individually browsable as chapter folders in GitHub. See [Evidence package notes](evidence/README.md) and the [chapter evidence register](docs/08-evidence-register.md) for filename-level cross-checks and known limitations.
 
 The ZIP's presence in GitHub has been verified. Its upload does not, by itself, verify that every screenshot cited by every report is readable in a final exported submission.
 

@@ -11,7 +11,7 @@ This is a navigation and filename-integrity check, not a replacement for the sev
 | Chapter | Report | Referenced image files found in archive | Exceptions / qualification |
 |---|---|---:|---|
 | 1 — Setup | [Setup](01-setup-report.md) | 3/3 | Setup captures do not include an installation log or full environment manifest. |
-| 2 — Command Injection | [Command Injection](02-command-injection.md) | 22/23 in the archived final-report filename references | `22-high-command-injection-no-space-pipe-whoami.png` was not found by exact filename. The report separately identifies `25-high-command-injection-whoami-output.png` as the visible High result; verify the cited source reference before exporting. |
+| 2 — Command Injection | [Command Injection](02-command-injection.md) | 21/21 filename references in the current repository report | The older archived draft has a different filename reference; the current published report's 21 image references all match archive members. The screenshot showing `_dvwa` does not display the input; the payload is recorded from the user's confirmation. |
 | 3 — CSRF | [Reconciled CSRF](03-csrf-reconciled-report.md) | 13/13 | High anomaly remains unverified; HTTP 302 alone is not proof of the internal cause. |
 | 4 — Reflected XSS | [Reflected XSS](04-reflected-xss.md) | 25/25 | Conclusions are limited to tested inputs. |
 | 5 — File Inclusion | [File Inclusion](05-file-inclusion.md) | 21/21 | No successful High bypass is claimed. |

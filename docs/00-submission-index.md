@@ -58,15 +58,16 @@ The current Library package additionally documents Setup and Reflected XSS. The 
 - [ ] Export/assemble a clean seven-chapter submission bundle (PDF or instructor-required format).
 - [ ] Verify every screenshot referenced by each report is present and readable in the exported bundle.
 - [ ] Confirm instructor's required format, naming convention, and final submission destination.
-- [ ] Publish the reconciled package to the intended GitHub repository (current connector access was read-only; no push has been made).
-- [ ] Post the updated repository/package link in the assignment Slack channel and retain the post permalink.
+- [x] Publish the seven chapter reports and submission index to the intended GitHub repository (`IamPeniel-star/dvwa-walkthrough`).
+- [ ] Upload the retained screenshot evidence into the repository's `evidence/` folders; screenshots are not included in this initial publication.
+- [ ] Post the updated repository link in the assignment Slack channel and retain the post permalink.
 - [ ] Confirm instructor receipt/acceptance or grade; no acceptance is evidenced here.
 
 ## Final readiness decision
 
 **Practical chapter work: documented as complete for the reviewed test sets.**  
 **Library documentation: seven-chapter index and Setup report prepared.**  
-**External submission: pending.** The repository has not been updated, a final export has not been validated against instructor formatting requirements, and no new Slack submission or instructor acceptance is claimed.
+**GitHub documentation publication: complete.** The seven chapter reports and index are committed to the new repository. Screenshot evidence upload, any instructor-required export, the updated Slack post, and instructor acceptance/grade remain unverified or pending.
 
 ## Repository and Slack references
 

@@ -28,7 +28,7 @@ Seven chapter reports and chapter evidence folders are published. Evidence is br
 
 ## Reconciliation decisions
 
-An earlier repository, `Akinloye3264/dvwa_walkthrough`, predates this seven-chapter package. Its claims were not copied forward where later retained evidence did not support them. A historical note is retained under `docs/archive/` and does not describe the current repository's state.
+An earlier repository, `Akinloye3264/dvwa_walkthrough`, predates this seven-chapter package. Its claims were not copied forward where later retained evidence did not support them. The current reports and evidence folders in this repository are authoritative; older working material retained in `evidence/00-General-and-Shared/` is archival context only.
 
 Claims remain deliberately narrow: no root access; CSRF High anomaly unverified; XSS conclusions limited to tested inputs; no successful File Inclusion High bypass; SQLi High multi-row extraction unproven; Blind SQLi evidence does not establish full credential extraction.
 
@@ -41,7 +41,7 @@ Claims remain deliberately narrow: no root access; CSRF High anomaly unverified;
 - [x] Historical repository claims kept separate.
 - [x] Evidence manifest retained.
 - [ ] Complete seven-chapter export in instructor-required format.
-- [ ] Visually inspect every cited screenshot in the final export.
+- [ ] Complete a final visual readability pass on every cited screenshot in the instructor-ready export.
 - [ ] Confirm instructor naming convention and submission destination.
 - [ ] Confirm instructor receipt/acceptance or grade.
 

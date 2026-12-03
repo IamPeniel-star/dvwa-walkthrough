@@ -32,7 +32,7 @@ The reviewed evidence demonstrates Boolean-based Blind SQL Injection at Low, Med
 
 **Source evidence:** `H04`–`H05` show `high.php` reading `$_COOKIE['id']` and concatenating it into the SQL query. The implementation uses `LIMIT 1` and returns different feedback for row existence; the false branch sets a 404 status and may introduce a random delay.
 
-**Finding:** Boolean-based SQL injection is demonstrated through the cookie input in the tested MySQL configuration. The true/false response contrast and HTTP 200/404 contrast are documented. High practical testing and screenshot review are complete; the written High report still needs to be incorporated into this consolidated document's final submission package (this document provides that summary).
+**Finding:** Boolean-based SQL injection is demonstrated through the cookie input in the tested MySQL configuration. The true/false response contrast and HTTP 200/404 contrast are documented. High practical testing and screenshot review are complete; the consolidated report contains the High-level findings and their practical/source evidence references. No separate missing High-level narrative is implied.
 
 ### 4. Impossible — defensive controls observed
 
@@ -57,7 +57,7 @@ The local DVWA lab demonstrates Boolean-based Blind SQL Injection at Low, Medium
 
 - Low: practical, source review, and evidence review complete.
 - Medium: practical, source review, and evidence review complete.
-- High: practical and evidence review complete; findings are summarized here.
+- High: practical and evidence review complete; the consolidated report includes the High-level results and evidence references.
 - Impossible: practical and source review complete; inconclusive CSRF screenshots correctly labeled.
 - Chapter 7: technical review is complete for the captured evidence. Before calling the assignment submission-ready, verify that the required final document format, title/cover details, and any instructor-specific submission requirements are satisfied. No evidence here establishes those external submission requirements.
 

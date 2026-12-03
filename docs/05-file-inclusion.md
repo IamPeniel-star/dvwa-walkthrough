@@ -32,7 +32,7 @@ Evidence: `20-medium-file-inclusion-source-code-terminal.png`, `21-medium-securi
 - A normal `file1.php` page was shown loading at High. A traversal-style request returned `ERROR: File not found!` in the captured browser result.
 - The evidence available for High does not establish a successful bypass; therefore no successful High-level exploitation is claimed.
 
-Evidence: `26-high-allowlisted-file1-page.png` and the captured High-level source/error screenshots in the folder (review exact screenshot filenames before final submission).
+Evidence: `26-high-allowlisted-file1-page.png` (normal allowed page), `33-high-file-inclusion-source-code.png` (source inspection), and `34-high-file-inclusion-traversal-rejected.png` (tested traversal rejection).
 
 ### Impossible
 - The Impossible security level was confirmed.
@@ -56,4 +56,4 @@ The lab demonstrated local file inclusion at Low and in the tested Medium scenar
 - Log rejected path inputs and return generic errors without exposing filesystem details.
 
 ## Evidence limitations / submission note
-The current folder contains screenshots for Low, Medium, High, and Impossible, but the High evidence set should be checked for exact filenames and completeness before submission. The findings above deliberately do not claim a successful High-level bypass. The Impossible-level conclusion is limited to the tested allowlist cases and source shown in the screenshots.
+The findings above deliberately do not claim a successful High-level bypass. The Impossible-level conclusion is limited to the tested allowlist cases and source shown in the screenshots. The complete screenshot collection is retained in the repository evidence archive; see [the evidence package notes](../evidence/README.md).

@@ -27,3 +27,8 @@ This is a complete downloadable collection, but it is not yet a chapter-by-chapt
 ## Handling
 
 Do not delete, rename, or overwrite the original evidence files during later organization. If screenshots are expanded into chapter folders, retain this ZIP and compare file hashes to the manifest.
+
+
+## Reconciliation note (3 December 2026)
+
+See [the chapter evidence register](../docs/08-evidence-register.md) for the filename-level cross-check and archive-layout clarification. The ZIP is flat under evidence/; its root MANIFEST.md has an introductory sentence that incorrectly describes duplicate filenames as preserved in separate paths. The archive itself uses unique flat filenames (including suffixes where needed). Per-file manifest entries remain the inventory; the introductory sentence should not be used to infer a nested folder layout. The archive has not been modified.

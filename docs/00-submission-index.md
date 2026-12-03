@@ -64,7 +64,7 @@ The public repository Akinloye3264/dvwa_walkthrough was linked in Slack on 11 Se
 - [ ] Expand evidence into individually browsable chapter folders, if useful or required by the instructor; preserve the ZIP as the complete archive.
 - [x] Create a supplementary submission cover and evidence-register PDF locally; it does not replace the seven chapter reports.
 - [ ] Assemble a complete seven-chapter export in the instructor-required format.
-- [x] Cross-check chapter report screenshot/evidence filenames against the retained ZIP; one Command Injection filename reference remains unmatched and is flagged in the evidence register.
+- [x] Cross-check the published chapter report's screenshot/evidence filenames against the retained ZIP; the current Command Injection report's 21 image references match archive members. Chapter-level counts and qualifications are recorded in the evidence register.
 - [ ] Visually inspect every cited screenshot in the final instructor-format export.
 - [ ] Confirm the instructor's required naming convention and final submission destination.
 - [x] Updated repository link posted in the assignment Slack channel: [Slack update](https://mensecconsulting.slack.com/archives/C0BM1E2MGJ1/p1796294699115429).

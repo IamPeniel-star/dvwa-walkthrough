@@ -33,37 +33,37 @@ The inspected `impossible.php` source checks the anti-CSRF token, applies `htmls
 Evidence is stored under `/Assignment 4 - DVWA/04-Reflected-XSS/`.
 
 ### Low
-- `01-reflected-xss-low-security-level.png` — security-level confirmation.
-- `01-low-security-level-confirmed.png` — duplicate copy of the same capture; retained.
-- `03-low-reflected-xss-alert.png` — browser alert displaying `xss`.
-- `04-low-reflected-xss-result-page.png` — reflected XSS result page.
+- [01-reflected-xss-low-security-level.png](../evidence/04-Reflected-XSS/01-reflected-xss-low-security-level.png) — security-level confirmation.
+- [01-low-security-level-confirmed.png](../evidence/04-Reflected-XSS/01-low-security-level-confirmed.png) — duplicate copy of the same capture; retained.
+- [03-low-reflected-xss-alert.png](../evidence/04-Reflected-XSS/03-low-reflected-xss-alert.png) — browser alert displaying `xss`.
+- [04-low-reflected-xss-result-page.png](../evidence/04-Reflected-XSS/04-low-reflected-xss-result-page.png) — reflected XSS result page.
 
 ### Medium
-- `01-medium-security-level-confirmed.png` — security-level confirmation.
-- `02-medium-security-level-confirmed.png` — second security-level capture; retained.
-- `01-medium-script-tag-filtered.png` — lowercase-tag filter result (`Hello alert('xss')`).
-- `02-medium-script-tag-filtered.png` — second/overlapping lowercase-tag filter result; retained.
-- `03-medium-source-code.png` — inspected Medium PHP source.
-- `03-medium-mixed-case-script-alert.png` — browser alert displaying `xss` after the mixed-case test.
-- `04-medium-reflected-xss-result-page.png` — reflected XSS result page.
-- `04-medium-mixed-case-script-execution.png` — second mixed-case execution capture; retained.
-- `05-medium-mixed-case-resulting-page.png` — page after the mixed-case execution test.
+- [01-medium-security-level-confirmed.png](../evidence/04-Reflected-XSS/01-medium-security-level-confirmed.png) — security-level confirmation.
+- [02-medium-security-level-confirmed.png](../evidence/04-Reflected-XSS/02-medium-security-level-confirmed.png) — second security-level capture; retained.
+- [01-medium-script-tag-filtered.png](../evidence/04-Reflected-XSS/01-medium-script-tag-filtered.png) — lowercase-tag filter result (`Hello alert('xss')`).
+- [02-medium-script-tag-filtered.png](../evidence/04-Reflected-XSS/02-medium-script-tag-filtered.png) — second/overlapping lowercase-tag filter result; retained.
+- [03-medium-source-code.png](../evidence/04-Reflected-XSS/03-medium-source-code.png) — inspected Medium PHP source.
+- [03-medium-mixed-case-script-alert.png](../evidence/04-Reflected-XSS/03-medium-mixed-case-script-alert.png) — browser alert displaying `xss` after the mixed-case test.
+- [04-medium-reflected-xss-result-page.png](../evidence/04-Reflected-XSS/04-medium-reflected-xss-result-page.png) — reflected XSS result page.
+- [04-medium-mixed-case-script-execution.png](../evidence/04-Reflected-XSS/04-medium-mixed-case-script-execution.png) — second mixed-case execution capture; retained.
+- [05-medium-mixed-case-resulting-page.png](../evidence/04-Reflected-XSS/05-medium-mixed-case-resulting-page.png) — page after the mixed-case execution test.
 
 ### High
-- `01-high-security-level-confirmed.png` — security-level confirmation.
-- `01-high-security-level-confirmed(1).png` — second security-level capture; retained. The canonical Chapter 4 reference is [`01-high-security-level-confirmed.png`](../evidence/04-Reflected-XSS/01-high-security-level-confirmed.png); a duplicate-source copy is retained under `duplicate-source-copies/High/`.
-- `02-high-reflected-xss-source.png` — High source-code capture.
-- `02-high-mixed-case-test-no-execution.png` — mixed-case test result with no alert.
-- `03-high-html-rendering.png` — HTML-rendering test result.
-- `04-high-basic-script-filtered.png` — basic script test result; no alert visible.
-- `05-high-mixed-case-script-filtered.png` — mixed-case test result; no alert visible.
-- `06-high-source-code-confirmed.png` — additional High source-code capture.
+- [01-high-security-level-confirmed.png](../evidence/04-Reflected-XSS/01-high-security-level-confirmed.png) — security-level confirmation.
+- [01-high-security-level-confirmed(1).png](../evidence/04-Reflected-XSS/01-high-security-level-confirmed(1).png) — second security-level capture; retained. The canonical Chapter 4 reference is [[01-high-security-level-confirmed.png](../evidence/04-Reflected-XSS/01-high-security-level-confirmed.png)](../evidence/04-Reflected-XSS/01-high-security-level-confirmed.png); a duplicate-source copy is retained under `duplicate-source-copies/High/`.
+- [02-high-reflected-xss-source.png](../evidence/04-Reflected-XSS/02-high-reflected-xss-source.png) — High source-code capture.
+- [02-high-mixed-case-test-no-execution.png](../evidence/04-Reflected-XSS/02-high-mixed-case-test-no-execution.png) — mixed-case test result with no alert.
+- [03-high-html-rendering.png](../evidence/04-Reflected-XSS/03-high-html-rendering.png) — HTML-rendering test result.
+- [04-high-basic-script-filtered.png](../evidence/04-Reflected-XSS/04-high-basic-script-filtered.png) — basic script test result; no alert visible.
+- [05-high-mixed-case-script-filtered.png](../evidence/04-Reflected-XSS/05-high-mixed-case-script-filtered.png) — mixed-case test result; no alert visible.
+- [06-high-source-code-confirmed.png](../evidence/04-Reflected-XSS/06-high-source-code-confirmed.png) — additional High source-code capture.
 
 ### Impossible
-- `01-impossible-source-code.png` — Impossible source-code capture, including token check and `htmlspecialchars()`.
-- `02-impossible-security-level-confirmed.png` — security-level confirmation.
-- `03-impossible-html-encoded-output.png` — HTML markup displayed as text.
-- `04-impossible-script-tag-encoded.png` — script markup displayed as text.
+- [01-impossible-source-code.png](../evidence/04-Reflected-XSS/01-impossible-source-code.png) — Impossible source-code capture, including token check and `htmlspecialchars()`.
+- [02-impossible-security-level-confirmed.png](../evidence/04-Reflected-XSS/02-impossible-security-level-confirmed.png) — security-level confirmation.
+- [03-impossible-html-encoded-output.png](../evidence/04-Reflected-XSS/03-impossible-html-encoded-output.png) — HTML markup displayed as text.
+- [04-impossible-script-tag-encoded.png](../evidence/04-Reflected-XSS/04-impossible-script-tag-encoded.png) — script markup displayed as text.
 
 ## Evidence notes
 - The Low security-level confirmation is present; the earlier missing-evidence note was incorrect.

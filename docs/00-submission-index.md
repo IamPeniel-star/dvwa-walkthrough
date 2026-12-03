@@ -80,11 +80,5 @@ The public repository Akinloye3264/dvwa_walkthrough was linked in Slack on 11 Se
 
 Repository publication and evidence upload must not be described as instructor submission or acceptance.
 
-## Repository and Slack references
-
-- Current repository: https://github.com/IamPeniel-star/dvwa-walkthrough
-- Earlier repository: https://github.com/Akinloye3264/dvwa_walkthrough
-- Earlier Slack post: https://mensecconsulting.slack.com/archives/C0BM1E2MGJ1/p1789136015105319
-- Updated Slack post: https://mensecconsulting.slack.com/archives/C0BM1E2MGJ1/p1796294699115429
 
 Preserve all original screenshots, duplicate-source files, and earlier reports. Do not delete evidence during any later restructuring.
